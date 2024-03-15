@@ -11,11 +11,11 @@ Yes! Please see the [Compatibility with MelonLoader](https://github.com/toebeann
 
 ## Nothing has changed in-game after I installed this!
 
-Aside from the console window opening up on Windows and some Linux systems, this pack won't make any noticeable changes in-game by itself. This pack simply loads BepInEx plugins and patchers (and MelonLoader mods and plugins), and it is up to _them_ to make changes to your game!
+**This pack doesn't make any noticeable changes in-game by itself.** This pack simply loads BepInEx plugins and patchers (and MelonLoader mods and plugins), and it is up to _them_ to make changes to your game!
 
-So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, or you have the file `LogOutput.log` generated in your `BepInEx` folder.
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
 
-If you have installed mods for BepInEx or MelonLoader and they're not working, see the below sections:
+If BepInEx itself seems to be working, but you have installed mods for BepInEx or MelonLoader which aren't working, see the below sections:
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
@@ -35,29 +35,11 @@ This BepInEx pack includes [Tobeys Plugin Doctor for BepInEx 5](https://github.c
 
 If simply prints a report of all found issues in the logs for you to read over, advising you on how to handle them.
 
-To access the report, simply load the file `BepInEx/LogOutput.log` in the text-editor of your choice, and search for `PLUGIN DOCTOR REPORT` (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
+To access the report, simply load the file `BepInEx/LogOutput.log` in the text-editor of your choice, and search for `PLUGIN DOCTOR REPORT` (with Ctrl+F where available).
 
 If the report advises you to consult with the developer of a plugin, you should go to wherever you downloaded that plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus Mods, the issues or discussions page on GitHub, et cetera. Failing that you can reach out to the wider modding community (see below).
 
 If the report advises you to consult with the modding community, at this time there is not a well-known discord server for me to recomend. In the meantime, you can make use of [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/supermarketsimulator/mods/9/?tab=posts), or [the disvussions section of this pack's GitHub repository](https://github.com/toebeann/BepInEx.SupermarketSimulator/discussions).
-
-## What's with the weird console window that opens whenever I start the game with BepInEx installed?
-
-This was added to the pack as an easy way for users on Windows and other compatible operating systems to determine whether BepInEx has been installed correctly. We have had a number of users think that it isn't working simply because they didn't see any difference in-game after installing BepInEx and nothing else.
-
-It's also a handy resource for mod authors, many of whom aren't aware that it exists unless shoved in their faces.
-
-## Can I close the console window?
-
-If you close the console window it will also close the game, so we advise against it.
-
-However, you can disable the console window easily with [Configuration Manager](https://github.com/BepInEx/BepInEx.ConfigurationManager). Once installed, in-game press F1, then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Supermarket Simulator for this change to take effect.
-
-With the console disabled, you can still access the log output from `BepInEx/LogOutput.log`.
-
-## I can't access the Steam overlay with BepInEx installed!
-
-Some users have reported inconsistent ability to access the in-game Steam overlay while the BepInEx console window is enabled. If you are having this issue, try disabling the console window following [the instructions above](#can-i-close-the-console-window).
 
 ## I'm running a pirated copy of the game and something isn't working right!
 
