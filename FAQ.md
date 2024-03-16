@@ -22,7 +22,7 @@ If BepInEx itself seems to be working, but you have installed mods for BepInEx o
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 - [Some of my MelonLoader mods or plugins anre't working!](#some-of-my-melonloader-mods-or-plugins-arent-working)
 
-## BepInEx loads, but **none** of my mods are working!
+## BepInEx loads, but _none_ of my mods are working!
 
 First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.SupermarketSimulator#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.SupermarketSimulator/blob/main/README.md#installing-mods) for details.
 
