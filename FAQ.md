@@ -1,6 +1,6 @@
 > [!TIP]\
-> All file paths mentioned in this FAQ are relative to your game folder, i.e. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `Supermarket Simulator.exe`).\
-> \
+> All file paths mentioned in this FAQ are relative to your game folder, i.e. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `Supermarket Simulator.exe`).
+> 
 > Steam users can find this folder by right-clicking the game in their Steam library and selecting `Manage` -> `Browse local files`.
 
 ## What is this?
