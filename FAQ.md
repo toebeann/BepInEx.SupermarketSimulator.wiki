@@ -20,6 +20,7 @@ So, if you haven't yet actually installed any mods, BepInEx is probably working 
 If BepInEx itself seems to be working, but you have installed mods for BepInEx or MelonLoader which aren't working, see the below sections:
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+- [Some of my MelonLoader mods or plugins anre't working!](#some-of-my-melonloader-mods-or-plugins-arent-working)
 
 ## BepInEx loads, but **none** of my mods are working!
 
@@ -27,7 +28,9 @@ First things first, make sure you actually installed the mods to the right place
 
 If _none_ of your mods are working, first try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
 
-Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+Otherwise, see the below sections:
+- [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+- [Some of my MelonLoader mods or plugins anre't working!](#some-of-my-melonloader-mods-or-plugins-arent-working)
 
 ## Some of my BepInEx plugins aren't working!
 
@@ -42,6 +45,10 @@ To access the report, simply load the file `BepInEx/LogOutput.log` in the text-e
 If the report advises you to consult with the developer of a plugin, you should go to wherever you downloaded that plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus Mods, the issues or discussions page on GitHub, et cetera. Failing that you can reach out to the wider modding community (see below).
 
 If the report advises you to consult with the modding community, at this time there is not a well-known discord server for me to recomend. In the meantime, you can make use of [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/supermarketsimulator/mods/9/?tab=posts), or [the disvussions section of this pack's GitHub repository](https://github.com/toebeann/BepInEx.SupermarketSimulator/discussions).
+
+## Some of my MelonLoader mods or plugins anre't working!
+
+Please refer to [BepInEx.MelonLoader.Loader's troubleshooting guide](https://github.com/BepInEx/BepInEx.MelonLoader.Loader#troubleshooting-issues-with-melonloader-modsplugins).
 
 ## I'm running a pirated copy of the game and something isn't working right!
 
