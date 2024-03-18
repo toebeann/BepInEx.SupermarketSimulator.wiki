@@ -34,17 +34,9 @@ Otherwise, see the below sections:
 
 ## Some of my BepInEx plugins aren't working!
 
-Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manager of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
+Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
-This BepInEx pack includes [Tobeys Plugin Doctor for BepInEx 5](https://github.com/toebeann/Tobey.PluginDoctor), a utility to help with troubleshooting common problems with BepInEx plugins.
-
-If simply prints a report of all found issues in the logs for you to read over, advising you on how to handle them.
-
-To access the report, simply load the file `BepInEx/LogOutput.log` in the text-editor of your choice, and search for `PLUGIN DOCTOR REPORT` (with Ctrl+F where available).
-
-If the report advises you to consult with the developer of a plugin, you should go to wherever you downloaded that plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus Mods, the issues or discussions page on GitHub, et cetera. Failing that you can reach out to the wider modding community (see below).
-
-If the report advises you to consult with the modding community, at this time there is not a well-known discord server for me to recomend. In the meantime, you can make use of [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/supermarketsimulator/mods/9/?tab=posts), or [the disvussions section of this pack's GitHub repository](https://github.com/toebeann/BepInEx.SupermarketSimulator/discussions).
+At the moment, the best you can do is reach out to the wider modding community for help. At this time there is not a well-known discord server for me to recomend. In the meantime, you can make use of [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/supermarketsimulator/mods/9/?tab=posts), or [the disvussions section of this pack's GitHub repository](https://github.com/toebeann/BepInEx.SupermarketSimulator/discussions).
 
 ## Some of my MelonLoader mods or plugins anre't working!
 
