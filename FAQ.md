@@ -17,7 +17,7 @@ Yes! Please see the [Compatibility with MelonLoader](https://github.com/toebeann
 
 So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
 
-If you are sure BepInEx itself is not working, the first thing to do is to make sure to reinstall the latest version of the pack, carefully following the instructions.
+If the `LogOutput.log` file is not being generated or updated when you run the game, the first thing to do is to reinstall the latest version of the pack, carefully following the instructions.
 
 If BepInEx itself seems to be working, but you have installed mods for BepInEx or MelonLoader which aren't working, see the below sections:
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
