@@ -11,7 +11,7 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 
 Yes! Please see the [Compatibility with MelonLoader](https://github.com/toebeann/BepInEx.SupermarketSimulator#compatibility-with-melonloader) section of the [README](https://github.com/toebeann/BepInEx.SupermarketSimulator/blob/main/README.md#compatibility-with-melonloader) for more information.
 
-## Nothing has changed in-game after I installed this!
+## It's not working!
 
 **This pack doesn't make any noticeable changes in-game by itself.** This pack simply loads BepInEx plugins and patchers (and MelonLoader mods and plugins), and it is up to _them_ to make changes to your game!
 
