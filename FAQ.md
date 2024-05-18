@@ -60,6 +60,6 @@ Please refer to [BepInEx.MelonLoader.Loader's troubleshooting guide](https://git
 
 ## I have a problem that isn't described above!
 
-You could reach out to the wider modding community for help. I recommend the [Modded Supermarket Simulator discord server](https://discord.gg/hjGpjB3GXA). Head to the `#general-support` channel, describe the problem you need help with, and upload our full log file (found at `BepInEx/LogOutput.log`) for the people there to look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+You could reach out to the wider modding community for help. I recommend the [Modded Supermarket Simulator discord server](https://discord.gg/hjGpjB3GXA). Head to the `#general-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
 Alternatively, feel free to post a comment on [the posts tab of this pack on Nexus Mods](https://www.nexusmods.com/supermarketsimulator/mods/9/?tab=posts) describing your issue, and I'll try to help you out. But be forewarned: if you're just going to ask a question which could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.SupermarketSimulator#readme) or this FAQ, there's a good chance you'll get a snarky response.
