@@ -52,7 +52,7 @@ Otherwise, see the below sections:
 
 Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
-At the moment, the best you can do is reach out to the wider modding community for help. I recommend the [Modded Supermarket Simulator discord server](https://discord.gg/hjGpjB3GXA). Head to the `#general-support` channel, describe the problem you need help with, and upload our full log file (found at `BepInEx/LogOutput.log`) for the people there to look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+At the moment, the best you can do is reach out to the wider modding community for help. I recommend the [Modded Supermarket Simulator discord server](https://discord.gg/hjGpjB3GXA). Head to the `#general-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
 ## Some of my MelonLoader mods or plugins aren't working!
 
