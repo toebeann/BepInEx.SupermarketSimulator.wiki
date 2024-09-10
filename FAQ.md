@@ -22,7 +22,7 @@ Pirated copies of games frequently break these assumptions, and therefore freque
 However, you can try the following links:
 - [Easy tutorial video to get all mods working on pirate copies](https://youtu.be/i8ju_10NkGY?si=w7jjDDHX4hT3XrzN)
 - [Detailed guide on how to mod pirated games](https://youtu.be/dQw4w9WgXcQ?si=tj-EV6VnMPtDtB6Z)
-- [The actual solution to your problems](https://isthereanydeal.com/game/supermarket-simulator--3/info/)
+- [The only legitimate solution to problems with pirate copies](https://isthereanydeal.com/game/supermarket-simulator--3/info/)
 
 ## It's not working!
 
