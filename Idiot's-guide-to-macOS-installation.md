@@ -28,7 +28,7 @@ If you're a glutton for punishment, follow these instructions to install manuall
       
       ![The files placed correctly in the game folder](https://github.com/user-attachments/assets/f5150eca-ebee-44de-a38e-2a72cc926132)
       
-      **ℹ️** _The contents of the archive may have changed since this screenshot was taken - make sure to move all files and folders from inside the downloaded archive into the folder, whether they appear in this screenshot or not. However, the `run_bepinex.sh` file should **always** be here - **in the same folder as the Contents or Supermarket Simulator_Data folder** - as it is integral to this guide._
+      **ℹ️** _The contents of the archive may have changed since this screenshot was taken - make sure to move all files and folders from inside the downloaded archive into the folder, whether they appear in this screenshot or not. However, the `run_bepinex.sh` file should **always** be here - **in the same folder as the Contents folder** - as it is integral to this guide._
       
 1. For step two, we need to make the `run_bepinex.sh` file executable, as this shell script is how we will launch the game with mods:
    
@@ -88,7 +88,7 @@ If you're a glutton for punishment, follow these instructions to install manuall
       ./run_bepinex.sh
       ```
       
-   1. You should now be able to continue by following the below steps. You'll probably need to quit Steam (`Command Q`) to run the game again.
+   1. You should now be able to continue by following the below steps. You'll probably need to force quit Steam (press `Option Command Escape` to open the Force Quit Applications menu) to be able to run the game via Steam again.
 
    If you see a prompt warning you that `libdoorstop.dylib` cannot be opened, follow these steps:
    
@@ -97,11 +97,7 @@ If you're a glutton for punishment, follow these instructions to install manuall
    1. Go to `Privacy & Security`.
    1. Towards the bottom you should see a message saying that `libdoorstop.dylib` was blocked. Click `Allow Anyway` and confirm any prompts that pop up.
    1. Run the game via Steam, confirming any prompts that pop up.
-   
-   On the other hand, in some instances Steam may just say that the game is launching forever but never actually load. To remedy this:
-   
-   
-   
+
 At this point, assuming the game opens as normal, you're done! BepInEx is installed! You're ready to go wild installing mods. Have fun!
 
 ***
