@@ -12,7 +12,7 @@ Simply download [Tobey's BepInEx x MelonLoader Pack for Supermarket Simulator](h
 
 ## Manual Installation
 
-If you're a glutton for punishment, follow these instructions to install manually:
+If gib doesn't work for you for whatever reason or you're simply a glutton for punishment, follow these instructions to install manually:
 
 1. Step one is to download BepInEx and put the files in your Supermarket Simulator installation folder:
    
