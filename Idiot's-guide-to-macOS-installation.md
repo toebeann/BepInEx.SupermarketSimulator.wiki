@@ -6,9 +6,7 @@ If you run into any unexpected issues while following this guide, join the [Modd
 
 ## Automated Installation with gib
 
-By far the easiest, most foolproof way to get BepInEx working for Supermarket Simulator is to to use [gib](https://github.com/toebeann/gib) _(tobey's Guided Installer for BepInEx)_. Unfortunately, gib is currently only available for users of macOS 13 (Ventura) or newer. [Please consider upgrading your macOS version if you can](https://github.com/toebeann/gib/issues/22#issuecomment-3037362220).
-
-For the rest of you, you will have to follow the [manual installation instructions](#manual-installation), which are quite technically challenging. I implore you to consider upgrading to a newer version of macOS if you are able, for your own security if not to be able to use gib or other software which require newer macOS versions.
+By far the easiest, most foolproof way to get BepInEx working for Supermarket Simulator is to to use [gib](https://github.com/toebeann/gib) _(tobey's Guided Installer for BepInEx)_. Unfortunately, gib is currently only available for macOS 13 (Ventura) or newer. [Please consider upgrading macOS if you you don't meet these requirements](https://github.com/toebeann/gib/issues/22#issuecomment-3037362220).
 
 Assuming you're running Ventura or newer, to get started simply download [Tobey's BepInEx x MelonLoader Pack for Supermarket Simulator](https://www.nexusmods.com/supermarketsimulator/mods/9), then follow the instructions in the [gib README](https://github.com/toebeann/gib#readme) to get BepInEx up and running.
 
