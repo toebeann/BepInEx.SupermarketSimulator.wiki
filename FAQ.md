@@ -19,7 +19,7 @@ If you do choose to install MelonLoader, any BepInEx mods you have installed wil
 
 With the release of the v1.1 update to Supermarket Simulator, the game developers have decided to enable IL2CPP, which fundamentally changes how the game works underneath the hood. Unfortunately, as of yet we have not found a way to get any mod loaders to work with the IL2CPP build of the game on macOS.
 
-You may find some success if you are willing to use tools like CrossOver or HyperPlay to install a Windows copy of Steam and the game, and configure your bottle with the environment variable `WINEDLLOVERRIDES="winhttp=n,b"`. Please note that I offer no support for this.
+You may find some success if you are willing to use tools like CrossOver or HyperPlay to install a Windows copy of Steam and the game, and configure your bottle with the environment variable `WINEDLLOVERRIDES="winhttp=n,b"` or to modify its Wine Configuration to add `winhttp` as an override in the **Libraries** tab. Please note that I offer no support for this.
 
 ## I'm running a pirated copy of the game and something isn't working right!
 
