@@ -37,7 +37,7 @@ However, you can try the following links:
 ## It's not working!
 
 > [!WARNING]
-> **If you ever had MelonLoader (or BepInEx x MelonLoader) installed, make sure to delete `version.dll` from the game folder!**
+> **If you ever had MelonLoader (or BepInEx x MelonLoader) installed, delete `version.dll` from the game folder!**
 > 
 > This file hasn't been relevant since October 2025, and will cause the game to crash on startup if you still have it.
 
