@@ -36,6 +36,11 @@ However, you can try the following links:
 
 ## It's not working!
 
+> [!WARNING]
+> **If you ever had MelonLoader (or BepInEx x MelonLoader) installed, delete `version.dll` from your game folder if you still have it!**
+> 
+> This file is no longer needed, and will cause the game to crash when BepInEx attempts to load plugins if you don't delete it!
+
 **This pack doesn't make any noticeable changes in-game by itself.** This pack simply loads BepInEx mods, and it is up to _them_ to make changes to your game!
 
 So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
