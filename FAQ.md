@@ -39,7 +39,7 @@ However, you can try the following links:
 > [!WARNING]
 > **If you ever had MelonLoader (or BepInEx x MelonLoader) installed, delete `version.dll` from your game folder if you still have it!**
 > 
-> This file is no longer needed, and will cause the game to crash when BepInEx attempts to load plugins if you don't delete it!
+> This file is no longer needed, and will cause the game to crash when BepInEx begins loading your mods.
 
 **This pack doesn't make any noticeable changes in-game by itself.** This pack simply loads BepInEx mods, and it is up to _them_ to make changes to your game!
 
